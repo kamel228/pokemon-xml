@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+    
+    <question>
+        <id>1</id>
+        <contenu>Quel est l'évolution finale de Salamèche ?</contenu>
+        <response1>Dracaufeu</response1>
+        <response2>Reptincel</response2>
+        <response3>Salamèche</response3>
+        <response4>Carapuce</response4>
+        <bonne_reponse>1</bonne_reponse>
+        <point>3</point>
+        <thematique>fue</thematique>
+    </question>
+    <question>
+        <id>2</id>
+        <contenu>Quel type est faible face aux attaques de type Feu ?</contenu>
+        <response1>Plante</response1>
+        <response2>Glace</response2>
+        <response3>Roche</response3>
+        <response4>Eau</response4>
+        <bonne_reponse>1</bonne_reponse>
+        <point>2</point>
+        <thematique>fue</thematique>
+    </question>
+    <question>
+        <id>3</id>
+        <contenu>Quel objet augmente la puissance des attaques de type Feu ?</contenu>
+        <response1>Baie Prine</response1>
+        <response2>Lunettes Choix</response2>
+        <response3>Charbon</response3>
+        <response4>Graine Miracle</response4>
+        <bonne_reponse>3</bonne_reponse>
+        <point>4</point>
+        <thematique>fue</thematique>
+    </question>
+    <question>
+        <id>4</id>
+        <contenu>Quel Pokémon légendaire de type Feu est gardien de Johto ?</contenu>
+        <response1>Ho-Oh</response1>
+        <response2>Entei</response2>
+        <response3>Suicune</response3>
+        <response4>Raikou</response4>
+        <bonne_reponse>1</bonne_reponse>
+        <point>5</point>
+        <thematique>fue</thematique>
+    </question>
+    <question>
+        <id>5</id>
+        <contenu>Quelle attaque de type Feu peut brûler l’adversaire ?</contenu>
+        <response1>Lance-Flammes</response1>
+        <response2>Éboulement</response2>
+        <response3>Luminocanon</response3>
+        <response4>Surf</response4>
+        <bonne_reponse>1</bonne_reponse>
+        <point>3</point>
+        <thematique>fue</thematique>
+    </question>
+
+    <question>
+        <id>6</id>
+        <contenu>Quel Pokémon de type Vol est l'évolution de Roucool ?</contenu>
+        <response1>Roucarnage</response1>
+        <response2>Roucoups</response2>
+        <response3>Piafabec</response3>
+        <response4>Hoothoot</response4>
+        <bonne_reponse>1</bonne_reponse>
+        <point>3</point>
+        <thematique>air</thematique>
+    </question>
+    <question>
+        <id>7</id>
+        <contenu>Quel type est immunisé aux attaques de type Sol ?</contenu>
+        <response1>Roche</response1>
+        <response2>Vol</response2>
+        <response3>Acier</response3>
+        <response4>Combat</response4>
+        <bonne_reponse>2</bonne_reponse>
+        <point>4</point>
+        <thematique>air</thematique>
+    </question>
+    <question>
+        <id>8</id>
+        <contenu>Quel Pokémon légendaire de type Vol est associé aux tempêtes de Hoenn ?</contenu>
+        <response1>Latios</response1>
+        <response2>Rayquaza</response2>
+        <response3>Salamence</response3>
+        <response4>Tornadus</response4>
+        <bonne_reponse>4</bonne_reponse>
+        <point>5</point>
+        <thematique>air</thematique>
+    </question>
+    <question>
+        <id>9</id>
+        <contenu>Quelle attaque de type Vol augmente la vitesse du lanceur ?</contenu>
+        <response1>Vive-Attaque</response1>
+        <response2>Turbo</response2>
+        <response3>Atterrissage</response3>
+        <response4>Danse-Plume</response4>
+        <bonne_reponse>4</bonne_reponse>
+        <point>3</point>
+        <thematique>air</thematique>
+    </question>
+    <question>
+        <id>10</id>
+        <contenu>Quel Pokémon de type Vol est aussi de type Psy dans Kalos ?</contenu>
+        <response1>Xatu</response1>
+        <response2>Sigilyph</response2>
+        <response3>Staross</response3>
+        <response4>Togekiss</response4>
+        <bonne_reponse>2</bonne_reponse>
+        <point>4</point>
+        <thematique>air</thematique>
+    </question>
+
+    <question>
+        <id>11</id>
+        <contenu>Quel type est très efficace contre les Pokémon Électrique ?</contenu>
+        <response1>Sol</response1>
+        <response2>Vol</response2>
+        <response3>Feu</response3>
+        <response4>Glace</response4>
+        <bonne_reponse>1</bonne_reponse>
+        <point>3</point>
+        <thematique>terre</thematique>
+    </question>
+    <question>
+        <id>12</id>
+        <contenu>Quel Pokémon de type Sol est connu pour sa haute défense ?</contenu>
+        <response1>Onix</response1>
+        <response2>Groudon</response2>
+        <response3>Steelix</response3>
+        <response4>Rhinocorne</response4>
+        <bonne_reponse>3</bonne_reponse>
+        <point>4</point>
+        <thematique>terre</thematique>
+    </question>
+    <question>
+        <id>13</id>
+        <contenu>Quel type de terrain augmente la puissance des attaques Sol ?</contenu>
+        <response1>Terrain rocailleux</response1>
+        <response2>Terrain herbeux</response2>
+        <response3>Terrain roc</response3>
+        <response4>Terrain herbu</response4>
+        <bonne_reponse>3</bonne_reponse>
+        <point>2</point>
+        <thematique>terre</thematique>
+    </question>
+    <question>
+        <id>14</id>
+        <contenu>Quel Pokémon de type Sol évolue en Carchacrok ?</contenu>
+        <response1>Grindur</response1>
+        <response2>Chacripan</response2>
+        <response3>Griknot</response3>
+        <response4>Minidraco</response4>
+        <bonne_reponse>3</bonne_reponse>
+        <point>4</point>
+        <thematique>terre</thematique>
+    </question>
+    <question>
+        <id>15</id>
+        <contenu>Quelle attaque de type Sol peut toucher tous les Pokémon sur le terrain ?</contenu>
+        <response1>Seisme</response1>
+        <response2>Éboulement</response2>
+        <response3>Telluriforce</response3>
+        <response4>Piège de Roc</response4>
+        <bonne_reponse>1</bonne_reponse>
+        <point>5</point>
+        <thematique>terre</thematique>
+    </question>
+
+</data>
